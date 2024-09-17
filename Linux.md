@@ -1,0 +1,1 @@
+To start you would use the "nmtui" command which would bring you to the ethernet connection page. Then go to "navigate a connection" and click on the first ethernet in the list. after that you go the the "IPV4"  and change it from automatic to manuel, then go to show and that will provide the ip address.
