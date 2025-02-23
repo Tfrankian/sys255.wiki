@@ -28,13 +28,6 @@ When I was setting up the dhcp01 workstation I started off by changing the netwo
 
 | Commands | |
 |-|-|
-|cd| Changes the directory |
-|mkdir| creates a directory|
-|cat| Displays file contents|
-|useradd| makes a new user|
-|nmtui| Brings you to the network settings menu|
-|sudo|Allows you to run a single command as the superuser|
-|sudo -i| makes you the superuser by opening a new interactive login shell with all the priviliges|
 |man| Displays all the info about specific commands or functions|
 |grep| Searches for specific words or files|
-
+|cp|Copies files or directories|
