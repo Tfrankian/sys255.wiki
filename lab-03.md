@@ -17,14 +17,6 @@ When I was setting up the dhcp01 workstation I started off by changing the netwo
 
 ****
 
-| Linux Directories | |
-|-|-|
-|/bin| Contains essential binary commands |
-|/etc| Contains system-wide configuration files and scripts |
-|/home| Contains user personal files and settings/data |
-|/var| Contains variable data |
-|/usr| Contains user-related programs and data |
-
 
 | Commands | |
 |-|-|
